@@ -1,0 +1,9 @@
+body { font-family: Arial, sans-serif; background: #f7f7f7; }
+.container { background: #fff; padding: 24px; margin: 24px auto; max-width: 700px; border-radius: 8px; box-shadow: 0 2px 8px #ccc; }
+h1 { text-align: center; }
+form, .search-section { display: flex; gap: 8px; margin-bottom: 16px; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 16px; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
+th { background: #eee; }
+#btree-view { background: #f0f8ff; padding: 12px; border-radius: 6px; min-height: 40px; }
+button { cursor: pointer; }

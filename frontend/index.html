@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý Sinh viên - B-Tree Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Quản lý Sinh viên (B-Tree bậc 3)</h1>
+    <div class="container">
+        <form id="student-form">
+            <input type="text" id="ma_sv" placeholder="Mã SV" required>
+            <input type="text" id="ho_ten" placeholder="Họ và Tên" required>
+            <select id="gioi_tinh">
+                <option value="Nam">Nam</option>
+                <option value="Nữ">Nữ</option>
+            </select>
+            <select id="khoa">
+                <option value="KHMT">KHMT</option>
+                <option value="TTNT">TTNT</option>
+                <option value="ATTT">ATTT</option>
+                <option value="KTPM">KTPM</option>
+                <option value="PMCL">PMCL</option>
+                <option value="KHCL">KHCL</option>
+                <option value="KHBC">KHBC</option>
+            </select>
+            <button type="submit">Thêm sinh viên</button>
+        </form>
+        <div class="search-section">
+            <input type="text" id="search_ma_sv" placeholder="Tìm theo Mã SV">
+            <input type="text" id="search_ho_ten" placeholder="Tìm theo Họ tên">
+            <button onclick="searchStudent()">Tìm kiếm</button>
+            <button onclick="loadStudents()">Xem tất cả</button>
+        </div>
+        <h2>Danh sách sinh viên</h2>
+        <table id="students-table">
+            <thead>
+                <tr>
+                    <th>Mã SV</th>
+                    <th>Họ và Tên</th>
+                    <th>Khoa</th>
+                    <th>Giới tính</th>
+                    <th>Xóa</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+        <h2>Cấu trúc B-Tree (Mã SV)</h2>
+        <div id="btree-view"></div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
