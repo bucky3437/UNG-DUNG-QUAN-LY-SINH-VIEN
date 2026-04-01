@@ -1,10 +1,10 @@
 class BTreeNode:
     def __init__(self, t, leaf=False):
-        self.t = t  # Minimum degree (bậc)
+        self.t = t  # 
         self.leaf = leaf
         self.keys = []
         self.children = []
-        self.values = []  # Lưu thông tin sinh viên
+        self.values = []  # 
 
 class BTree:
     def __init__(self, t=3):
@@ -85,5 +85,4 @@ class BTree:
         return result
 
     def delete(self, k):
-        # Để đơn giản, không cài đặt xóa hoàn chỉnh (có thể bổ sung sau)
         pass

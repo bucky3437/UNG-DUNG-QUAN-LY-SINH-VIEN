@@ -60,7 +60,6 @@ async function loadBTree() {
         div.innerText = 'Cây rỗng';
         return;
     }
-    // Hiển thị dạng danh sách các node
     btree.forEach(([key, value]) => {
         const p = document.createElement('p');
         p.innerText = `Mã SV: ${key} | Họ tên: ${value.ho_ten} | Khoa: ${value.khoa || ''}`;
@@ -68,6 +67,5 @@ async function loadBTree() {
     });
 }
 
-// Tải dữ liệu ban đầu
 loadStudents();
 loadBTree();

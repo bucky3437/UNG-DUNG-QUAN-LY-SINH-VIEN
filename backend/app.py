@@ -63,7 +63,6 @@ def delete_student(ma_sv):
     global students, btree
     students = [sv for sv in students if sv['ma_sv'] != ma_sv]
 
-    # Xây lại B-Tree từ danh sách sinh viên còn lại để phản ánh việc xóa trên index
     new_tree = BTree(t=3)
     for sv in students:
         new_tree.insert(sv['ma_sv'], sv)
